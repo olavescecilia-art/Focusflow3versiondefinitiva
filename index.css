@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  --font-timer: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg: #F5F1ED;
+  --text: #4A423C;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
